@@ -79,6 +79,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
     - uses: actions/checkout@v4
+
+    - name: Set up Python ${{ matrix.python-version }}
+      uses: actions/setup-python@v7
+      with:
+        python-version: "3.14"
+
     - name: Build and publish
       if: github.event_name == 'push' && startsWith(github.event.ref, 'refs/tags')
       env:
