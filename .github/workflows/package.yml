@@ -88,4 +88,3 @@ jobs:
         pip install build twine
         python -m build
         twine upload dist/*
-      continue-on-error: true
