@@ -29,7 +29,7 @@ classifiers = [
     "Topic :: Software Development :: Libraries :: Python Modules",
 ]
 dependencies = [
-    "Django>=4.2,<6.2",
+    "Django>=4.2,<7",
     # TODO: Require the opencivicdata release that includes Django 6 support
     # (opencivicdata/python-opencivicdata#157) once it is published
     "opencivicdata>=3.4.0",
