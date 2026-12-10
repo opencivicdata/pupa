@@ -58,9 +58,7 @@ jobs:
       run: |
         sudo apt update
         sudo apt install -y gdal-bin
-        # TODO: Drop the opencivicdata URL once it publishes a release with Django 6 support
-        pip install .[dev] "Django~=${{ matrix.django-series }}.0" \
-          "opencivicdata @ git+https://github.com/opencivicdata/python-opencivicdata.git@feature/django6-support"
+        pip install .[dev] "Django~=${{ matrix.django-series }}.0"
     - name: Lint with flake8
       run: |
         flake8 pupa

@@ -30,9 +30,7 @@ classifiers = [
 ]
 dependencies = [
     "Django>=4.2,<7",
-    # TODO: Require the opencivicdata release that includes Django 6 support
-    # (opencivicdata/python-opencivicdata#157) once it is published
-    "opencivicdata>=3.4.0",
+    "opencivicdata>=4.0.0",
     "dj_database_url>=0.3.0",
     "scrapelib>=1.0",
     "jsonschema>=3.0.0",
