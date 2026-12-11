@@ -91,4 +91,4 @@ jobs:
       run: |
         pip install build twine
         python -m build
-        twine upload dist/*
+        twine upload --verbose dist/*
